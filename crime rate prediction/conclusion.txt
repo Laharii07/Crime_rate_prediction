@@ -1,0 +1,4 @@
+CRIME RATE ANALYSIS – FINAL CONCLUSION
+--------------------------------------
+Optimal number of clusters (K): 2
+Cluster profiles, PCA plots, and prediction results saved.
